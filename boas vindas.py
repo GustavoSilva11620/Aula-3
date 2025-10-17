@@ -1,0 +1,5 @@
+#print("escreve o teu nome:")
+#nome=input()
+#print("boas vindas "+nome+"!")
+name=input("O seu nome aqui:")
+print("boas vindas "+name)
